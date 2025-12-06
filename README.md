@@ -261,13 +261,6 @@ API ini menggunakan kode HTTP standar:
 - `404`: Not Found (resource tidak ditemukan)
 - `500`: Internal Server Error
 
-## Testing
-
-Jalankan unit test dengan:
-```bash
-php spark test
-```
-
 ## Lisensi
 
 This project is licensed under the MIT License.
